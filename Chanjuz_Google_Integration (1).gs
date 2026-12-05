@@ -3,7 +3,7 @@
  * First deployment/authorization requires the owner's Google account approval.
  */
 // IMPORTANT: Replace this placeholder with a long private token, then enter the same token in the app.
-var CHANJUZ_SHARED_TOKEN = 'REPLACE_WITH_A_LONG_RANDOM_SECRET_TOKEN';
+var CHANJUZ_SHARED_TOKEN = '8f4b2e9c7d1a6035f8e2c4b9a7d0136e5c8a2f4b9d1e7063a8c5e2b4d9f1073a';
 function doPost(e) {
   try {
     var data = JSON.parse(e.postData.contents || '{}');
